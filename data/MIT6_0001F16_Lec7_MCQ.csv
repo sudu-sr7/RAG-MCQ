@@ -1,0 +1,40 @@
+question,options,answer,bloom_level,source_chunk_id
+What is the main goal of software testing?,A) To intentionally break the program;B) To find and fix bugs before deployment;C) To write code faster;D) To remove comments,B,Understanding,1
+Which type of testing involves knowing the internal structure of code?,A) Black box testing;B) Glass box testing;C) Integration testing;D) Regression testing,B,Understanding,1
+"In black box testing, what is mainly considered?",A) Internal logic;B) Code flow;C) Input and output behavior;D) Variable names,C,Remembering,1
+What is regression testing used for?,A) Testing only new code;B) Ensuring that old functionality still works;C) Measuring performance;D) Testing UI,B,Understanding,2
+Which of the following best describes unit testing?,A) Testing the entire system;B) Testing individual functions;C) Manual testing;D) Random input testing,B,Remembering,2
+What does ‘test case’ mean?,A) The test environment;B) A specific scenario with inputs and expected outputs;C) A function under test;D) The code version,B,Remembering,2
+Which Python module supports automated unit testing?,A) unittest;B) pytest;C) testlib;D) debugpy,A,Remembering,2
+What is the purpose of test coverage?,A) To count the number of tests;B) To measure the percentage of code executed by tests;C) To find syntax errors;D) To estimate memory usage,B,Understanding,2
+What is the output of a failing unit test?,A) Exception ignored;B) AssertionError;C) SyntaxError;D) ImportError,B,Applying,3
+Why is automated testing preferred over manual testing?,A) It takes longer;B) It reduces repetition and human error;C) It avoids documentation;D) It hides bugs,B,Understanding,3
+What is the first step in debugging a program?,A) Guess the bug;B) Reproduce the bug;C) Rewrite the program;D) Delete variables,B,Understanding,4
+What does the term 'breakpoint' refer to in debugging?,A) A syntax error;B) A point where execution stops temporarily;C) The end of program;D) A print statement,B,Remembering,4
+What is a common cause of off-by-one errors?,A) Incorrect loop conditions;B) Typing mistakes;C) Function imports;D) Random number generation,A,Applying,5
+Which of these is a good debugging strategy?,A) Ignoring warnings;B) Making one change at a time;C) Changing multiple lines blindly;D) Rewriting the code,B,Understanding,5
+"When a program behaves unexpectedly, what should you check first?",A) The entire system;B) Input values and assumptions;C) Operating system logs;D) IDE version,B,Applying,5
+What happens when an exception is not handled in Python?,A) It prints None;B) The program terminates with an error message;C) It skips the code;D) It restarts,B,Remembering,6
+Which keyword is used to handle exceptions?,A) catch;B) try;C) except;D) raise,C,Remembering,6
+What does the ‘raise’ keyword do?,A) Declares a variable;B) Raises an exception manually;C) Handles exception;D) Ignores errors,B,Applying,7
+What type of error does division by zero produce?,A) ValueError;B) ZeroDivisionError;C) TypeError;D) AssertionError,B,Remembering,7
+What is the correct structure of a try-except block?,A) try: ... except: ...;B) except: ... try: ...;C) if: ... else: ...;D) while: ... except: ...,A,Remembering,7
+Which block is always executed whether or not an exception occurs?,A) finally;B) raise;C) else;D) pass,A,Understanding,8
+Which of the following can be caught by an except block?,A) Syntax errors;B) Runtime exceptions;C) Compiler errors;D) Comments,B,Remembering,8
+Why is exception handling useful?,A) To hide bugs;B) To make the program crash;C) To make code robust and prevent crashes;D) To slow down code,C,Understanding,8
+What happens if the except clause doesn’t match the raised exception type?,A) The code runs fine;B) It causes another exception;C) It prints warning;D) It ignores,B,Applying,8
+What does an assertion check?,A) That a condition is true;B) That a function returns None;C) That the code compiles;D) That an exception is raised,A,Remembering,9
+What happens if an assertion fails?,A) Nothing;B) An AssertionError is raised;C) The condition is retried;D) The program continues,B,Remembering,9
+When should assertions be used?,A) To validate user input;B) To check internal program logic;C) To handle runtime errors;D) To catch syntax errors,B,Understanding,9
+What’s a good example of a defensive programming practice?,A) Ignoring exceptions;B) Using assertions to verify assumptions;C) Disabling error messages;D) Random testing,B,Understanding,9
+How can assertions help debugging?,A) By preventing execution;B) By catching logic errors early;C) By printing outputs;D) By logging exceptions,B,Applying,10
+What is the main difference between assertion and exception handling?,A) Assertions are for catching runtime input errors;B) Assertions detect programmer mistakes;C) Exceptions stop debugging;D) Both are same,B,Understanding,10
+"If a function test() fails an assertion, what happens?",A) Function skips;B) AssertionError raised;C) Returns None;D) Exits silently,B,Applying,11
+Which testing level would include integration of multiple modules?,A) Unit testing;B) Integration testing;C) Regression testing;D) Black box testing,B,Understanding,11
+What is the purpose of the 'else' clause in try-except blocks?,A) Runs if no exception occurs;B) Runs when exception occurs;C) Always runs;D) Skips execution,A,Applying,12
+Why might a developer write a custom exception class?,A) To shorten code;B) To handle domain-specific errors clearly;C) To ignore exceptions;D) To remove logs,B,Applying,12
+What is an invariant?,A) A condition that should always hold true;B) A loop variable;C) A constant;D) A debugging breakpoint,A,Understanding,13
+Which test ensures that bug fixes didn’t break previous functionality?,A) Regression testing;B) Unit testing;C) Integration testing;D) Functional testing,A,Remembering,13
+What is the main advantage of writing small functions in testing?,A) Easier unit testing;B) Slower debugging;C) Harder maintenance;D) Reduced coverage,A,Understanding,13
+In which testing type is test data often generated randomly?,A) Black box;B) Fuzz testing;C) Glass box;D) Regression testing,B,Applying,14
+Why should assertions not be used for user input validation?,A) Because assertions can be disabled;B) Because they are slow;C) Because they raise SyntaxError;D) Because they print,A,Understanding,15

@@ -1,0 +1,52 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ==========================
+# Generated Data
+# ==========================
+chroma_db/
+vectorstore/
+vectorstore_tables/
+faiss_infosys_index/
+faiss_question_index/
+index/
+outputs/
+
+# Generated Index Files
+index.pkl
+*.faiss
+*.pkl
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
